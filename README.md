@@ -18,8 +18,12 @@ Create 的核工业附属模组，目标平台 **Minecraft 1.20.1 + Forge**。�
 | 组件 | 版本 |
 | :--- | :--- |
 | Minecraft | 1.20.1 |
-| Forge | 47.4.16（待官方核实） |
-| Create | 1.20.1-0.5.1.j |
+| Forge | 47.4.29 |
+| Create | 6.0.8-289 |
+| Flywheel | 1.0.5 |
+| Ponder | 1.0.91 |
+| Registrate | MC1.20-1.3.3 |
+| Mappings | Parchment 2023.09.03 |
 | Java | 17 |
 
 ## 构建

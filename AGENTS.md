@@ -4,11 +4,14 @@
 
 ## 项目基线（锁定，不要擅自升级）
 
-- Minecraft 1.20.1，Forge 47.4.16（以官方核实为准）
-- Create 1.20.1-0.5.1.j
+- Minecraft 1.20.1，Forge 47.4.29
+- Create 6.0.8-289（1.20.1 最终版本，6.0.9 不发布到 1.20.1）
+- Flywheel 1.0.5，Ponder 1.0.91，Registrate MC1.20-1.3.3
+- 映射：Parchment 2023.09.03
 - Java 17（不是 21）
 - mod ID：`real_nuclear`；包名：`io.github.realnuclear`
 - 构建工具：ForgeGradle（插件版本见 build.gradle，首次构建可能需要核对）
+- 版本以 gradle.properties 为准，不要擅自改动
 
 不要把工程迁移到 NeoForge、1.21.x 或 Java 21。API 只使用 Forge 1.20.1 的写法：`DeferredRegister`、`RegistryObject`、`SimpleChannel`、`MinecraftForge.EVENT_BUS`。不要使用 `DataComponents`、`StreamCodec`、`CustomPacketPayload`、`DeferredHolder`、`RegisterPayloadHandler`，它们在 1.20.1 不存在。
 
