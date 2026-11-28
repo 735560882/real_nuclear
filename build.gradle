@@ -1,4 +1,4 @@
-// 未经构建验证：ForgeGradle 插件版本与依赖坐标（含 Create 的 slim 分类器、Flywheel/Ponder/Registrate 的 Forge 坐标）需在本地首次构建时核对。
+// 依赖坐标采用 Create 官方声明；ForgeGradle 插件版本仍未经构建验证。
 plugins {
     id 'java-library'
     id 'net.minecraftforge.gradle' version '[6.0,6.2)'
@@ -22,18 +22,18 @@ minecraft {
 }
 
 repositories {
-    mavenCentral()
-    maven { url = 'https://maven.minecraftforge.net' }
-    maven { url = 'https://maven.createmod.net' }
-    maven { url = 'https://www.cursemaven.com'; content { includeGroup 'curse.maven' } }
+    maven { url = "https://maven.createmod.net" }      // Create, Ponder, Flywheel
+    maven { url = "https://maven.ithundxr.dev/mirror" } // Registrate
 }
 
 dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
-    implementation fg.deobf("com.simibubi.create:create-${minecraft_version}:${create_version}:slim")
-    implementation fg.deobf("dev.engine-room.flywheel:flywheel-forge-${minecraft_version}:${flywheel_version}")
-    implementation fg.deobf("net.createmod.ponder:ponder-forge:${ponder_version}+mc${minecraft_version}")
-    implementation fg.deobf("com.tterrag.registrate:Registrate:${registrate_version}")
+
+    implementation(fg.deobf("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false })
+    implementation(fg.deobf("net.createmod.ponder:Ponder-Forge-${minecraft_version}:${ponder_version}"))
+    compileOnly(fg.deobf("dev.engine-room.flywheel:flywheel-forge-api-${minecraft_version}:${flywheel_version}"))
+    runtimeOnly(fg.deobf("dev.engine-room.flywheel:flywheel-forge-${minecraft_version}:${flywheel_version}"))
+    implementation(fg.deobf("com.tterrag.registrate:Registrate:${registrate_version}"))
 }
 
 tasks.withType(JavaCompile).configureEach {
