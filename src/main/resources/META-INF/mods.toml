@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/735560882/real_nuclear/issues"
+
+[[mods]]
+modId = "real_nuclear"
+version = "0.1.0-alpha"
+displayName = "真实核电"
+authors = "735560882 and contributors"
+description = '''
+真实核电：面向 Create 的核工业附属模组（1.20.1 Forge，Alpha 骨架）。
+'''
+
+[[dependencies.real_nuclear]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.real_nuclear]]
+modId = "create"
+mandatory = true
+versionRange = "[0.5.1,)"
+ordering = "AFTER"
+side = "BOTH"
