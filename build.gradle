@@ -1,7 +1,7 @@
 // 依赖坐标采用 Create 官方声明；ForgeGradle 插件版本仍未经构建验证。
 plugins {
     id 'java-library'
-    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    id 'net.minecraftforge.gradle' version '6.0.29'
 }
 
 version = mod_version
