@@ -7,7 +7,7 @@
 - Minecraft 1.20.1，Forge 47.4.29
 - Create 6.0.8-289（1.20.1 最终版本，6.0.9 不发布到 1.20.1）
 - Flywheel 1.0.5，Ponder 1.0.91，Registrate MC1.20-1.3.3
-- 映射：Parchment 2023.09.03
+- 映射：official 1.20.1
 - Java 17（不是 21）
 - mod ID：`real_nuclear`；包名：`io.github.realnuclear`
 - 构建工具：ForgeGradle（插件版本见 build.gradle，首次构建可能需要核对）

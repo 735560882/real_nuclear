@@ -23,7 +23,7 @@ Create 的核工业附属模组，目标平台 **Minecraft 1.20.1 + Forge**。�
 | Flywheel | 1.0.5 |
 | Ponder | 1.0.91 |
 | Registrate | MC1.20-1.3.3 |
-| Mappings | Parchment 2023.09.03 |
+| Mappings | Official 1.20.1 |
 | Java | 17 |
 
 ## 构建
