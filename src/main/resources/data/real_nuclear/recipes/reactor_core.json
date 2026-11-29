@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "IFI",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "F": {
+      "item": "real_nuclear:uranium_fuel_rod"
+    }
+  },
+  "result": {
+    "item": "real_nuclear:reactor_core"
+  }
+}

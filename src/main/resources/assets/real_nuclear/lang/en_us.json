@@ -1,0 +1,10 @@
+{
+  "itemGroup.real_nuclear": "Real Nuclear",
+  "block.real_nuclear.uranium_ore": "Uranium Ore",
+  "block.real_nuclear.deepslate_uranium_ore": "Deepslate Uranium Ore",
+  "block.real_nuclear.uranium_block": "Block of Uranium",
+  "item.real_nuclear.raw_uranium": "Raw Uranium",
+  "item.real_nuclear.uranium_ingot": "Uranium Ingot",
+  "item.real_nuclear.uranium_fuel_rod": "Uranium Fuel Rod",
+  "block.real_nuclear.reactor_core": "Reactor Core"
+}

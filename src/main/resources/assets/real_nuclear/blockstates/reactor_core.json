@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "real_nuclear:block/reactor_core"
+    }
+  }
+}

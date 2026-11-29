@@ -1,0 +1,10 @@
+{
+  "itemGroup.real_nuclear": "真实核电",
+  "block.real_nuclear.uranium_ore": "铀矿石",
+  "block.real_nuclear.deepslate_uranium_ore": "深层铀矿石",
+  "block.real_nuclear.uranium_block": "铀块",
+  "item.real_nuclear.raw_uranium": "粗铀",
+  "item.real_nuclear.uranium_ingot": "铀锭",
+  "item.real_nuclear.uranium_fuel_rod": "铀燃料棒",
+  "block.real_nuclear.reactor_core": "反应堆堆芯"
+}
