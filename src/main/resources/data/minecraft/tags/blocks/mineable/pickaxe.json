@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "real_nuclear:uranium_ore",
+    "real_nuclear:deepslate_uranium_ore",
+    "real_nuclear:uranium_block",
+    "real_nuclear:reactor_core"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "real_nuclear:uranium_block"
+    }
+  ],
+  "result": {
+    "item": "real_nuclear:uranium_ingot",
+    "count": 9
+  }
+}

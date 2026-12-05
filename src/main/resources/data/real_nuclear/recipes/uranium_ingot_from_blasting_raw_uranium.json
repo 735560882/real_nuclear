@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "real_nuclear:raw_uranium"
+  },
+  "result": "real_nuclear:uranium_ingot",
+  "experience": 0.7,
+  "cookingtime": 100
+}
